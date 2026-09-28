@@ -36,12 +36,28 @@ layout: default
           <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
         <div class="profile-links" style="margin-top:15px; font-size:0.95rem; line-height:1.9;">
-          <div><a href="mailto:chihan.cui@wisc.edu"><i class="fas fa-envelope fa-fw"></i> Email</a></div>
-          <div><a href="https://github.com/HermesCui" target="_blank" rel="noopener"><i class="fab fa-github fa-fw"></i> GitHub</a></div>
-          <div><a href="https://www.linkedin.com/in/chihan-cui-741b121a9" target="_blank" rel="noopener"><i class="fab fa-linkedin fa-fw"></i> LinkedIn</a></div>
-          <div><a href="https://x.com/HermesCui" target="_blank" rel="noopener"><i class="fab fa-x-twitter fa-fw"></i> X (Twitter)</a></div>
-          <div><a href="https://scholar.google.com/citations?user=vBvTi6wAAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar fa-fw"></i> Google Scholar</a></div>
-          <div><a href="/cv/"><i class="fas fa-file-alt fa-fw"></i> CV</a></div>
+          <div>
+            <a href="mailto:chihan.cui@wisc.edu"><i class="fas fa-envelope fa-fw"></i> Email</a>
+          </div>
+          <div>
+            <a href="https://github.com/HermesCui" target="_blank" rel="noopener"><i class="fab fa-github fa-fw"></i> GitHub</a>
+          </div>
+          <div>
+            <a href="https://www.linkedin.com/in/chihan-cui-741b121a9" target="_blank" rel="noopener"
+              ><i class="fab fa-linkedin fa-fw"></i> LinkedIn</a
+            >
+          </div>
+          <div>
+            <a href="https://x.com/HermesCui" target="_blank" rel="noopener"><i class="fab fa-x-twitter fa-fw"></i> X (Twitter)</a>
+          </div>
+          <div>
+            <a href="https://scholar.google.com/citations?user=vBvTi6wAAAAJ" target="_blank" rel="noopener"
+              ><i class="ai ai-google-scholar fa-fw"></i> Google Scholar</a
+            >
+          </div>
+          <div>
+            <a href="{{ site.data.socials.cv_pdf | relative_url }}"><i class="fas fa-file-alt fa-fw"></i> CV</a>
+          </div>
         </div>
       </div>
     {% endif %}
@@ -71,7 +87,6 @@ layout: default
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
-
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}

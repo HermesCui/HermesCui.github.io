@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      CV |
+      {{ site.first_name }}
+      {{ site.last_name }}
+    </title>
+    <meta http-equiv="refresh" content="0; url={{ page.cv_pdf | relative_url }}">
+    <link rel="canonical" href="{{ page.cv_pdf | absolute_url }}">
+  </head>
+  <body>
+    <p><a href="{{ page.cv_pdf | relative_url }}">Open the full CV (PDF)</a></p>
+  </body>
+</html>

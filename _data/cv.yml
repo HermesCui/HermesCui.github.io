@@ -32,6 +32,12 @@ cv:
           - "Advisors: Qizhen Zhang and Phil Bernstein"
 
     Experience:
+      - company: Expert-Choice Routing for Diffusion Language Models
+        position: Co-first author | COLM 2026
+        highlights:
+          - "Co-first-authored research on expert-choice routing for diffusion language models, enabling balanced expert utilization and adaptive computation."
+          - "The approach varies expert capacity across denoising steps, improving throughput and convergence over token-choice routing."
+
       - company: UCCL-EP
         position: Portable expert-parallel communication library for MoE models (1200+ stars)
         start_date: 2025-06
@@ -40,21 +46,13 @@ cv:
         highlights:
           - "Achieved 2.1x throughput improvement on AWS EFA and 45% higher training throughput for DeepSeek-V3 on AMD clusters. Integrated into vLLM and Megatron-LM."
 
-      - company: dpBento
+      - company: dpBento (SoCC 2026)
         position: Benchmarking framework for SmartNICs and DPUs
         start_date: 2024-03
         end_date: 2024-09
         summary: "Supervisor: Qizhen Zhang & Philip A. Bernstein"
         highlights:
           - "Designed and implemented a flexible benchmarking framework for evaluating DPU performance in disaggregated environments."
-
-      - company: Distributed Transaction Protocols
-        position: Retry policy analysis in Lotus framework
-        start_date: 2024-09
-        end_date: 2025-02
-        summary: "Supervisor: Dixin Tang"
-        highlights:
-          - "Developed multiple retry policies and conducted empirical comparisons across various transaction protocols."
 
       - company: Sirius
         position: GPU-accelerated SQL engine (800+ stars)
@@ -64,18 +62,32 @@ cv:
           - "Built hybrid Top-N execution engine, achieving up to 6.12x end-to-end speedup on ClickBench."
 
     Publications:
+      - title: "CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?"
+        authors:
+          - Shuang Ma, Yuyi Li, Yihan Zhang, Hezhi Xie, Danyang Chen, Shuyang Ji, Ziming Mao, Cheng Ji, Ansha Prashanth, Wenting Yang, Yiran Wang, Chihan Cui, Pei Yu Lin, Ion Stoica, and Yang Zhou
+        publisher: arXiv preprint arXiv:2608.04450
+        releaseDate: "2026"
+        url: https://arxiv.org/abs/2608.04450
+
+      - title: "Expert-Choice Routing Enables Adaptive Computation in Diffusion Language Models"
+        authors:
+          - Shuibai Zhang*, Caspian Zhuang*, Chihan Cui*, Zhihan Yang, Fred Zhangzhi Peng, Yanxin Zhang, Haoyue Bai, Zack Jia, Yang Zhou, Guanhua Chen, and Ming Liu
+        publisher: COLM 2026
+        releaseDate: "2026"
+        url: https://arxiv.org/abs/2604.01622
+
       - title: "UCCL-EP: Portable Expert-Parallel Communication"
         authors:
-          - Ziming Mao, Yihan Zhang, Chihan Cui, et al.
+          - Ziming Mao, Yihan Zhang, Chihan Cui, Kaichao You, Zhongjie Chen, Zhiying Xu, Scott Shenker, Costin Raiciu, Yang Zhou, and Ion Stoica
         publisher: OSDI 2026
         releaseDate: "2026"
         url: https://arxiv.org/abs/2512.19849
 
-      - title: "dpBento: Benchmarking DPUs for Data Processing"
+      - title: "Making Sense of DPU Performance for Cloud Data Processing"
         authors:
-          - Jiasheng Hu, Chihan Cui, Anna Li, et al.
-        publisher: arXiv preprint arXiv:2504.05536
-        releaseDate: "2025"
+          - Jiasheng Hu, Chihan Cui, Yuanfan Chen, Philip A. Bernstein, Jialin Li, and Qizhen Zhang
+        publisher: SoCC 2026
+        releaseDate: "2026"
         url: https://arxiv.org/abs/2504.05536
 
     Volunteer:
