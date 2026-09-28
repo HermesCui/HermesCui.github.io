@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "",
+          description: "Full two-page curriculum vitae. Updated September 28, 2026.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -472,7 +472,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/cv/", "_blank");
+          window.open("/assets/pdf/Chihan_Cui_CV.pdf", "_blank");
         },
       },{
         id: 'social-email',
