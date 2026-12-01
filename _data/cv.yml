@@ -90,6 +90,11 @@ cv:
         releaseDate: "2026"
         url: https://arxiv.org/abs/2504.05536
 
+    Academic Service:
+      - company: OSDI 2026
+        position: Artifact Evaluation Committee Member
+        url: https://www.usenix.org/conference/osdi26/call-for-artifacts
+
     Volunteer:
       - company: University of Wisconsin-Madison
         position: "TA, Intro to Big Data Systems"
