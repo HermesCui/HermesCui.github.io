@@ -65,8 +65,8 @@ cv:
       - title: "CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?"
         authors:
           - Shuang Ma, Yuyi Li, Yihan Zhang, Hezhi Xie, Danyang Chen, Shuyang Ji, Ziming Mao, Cheng Ji, Ansha Prashanth, Wenting Yang, Yiran Wang, Chihan Cui, Pei Yu Lin, Ion Stoica, and Yang Zhou
-        publisher: arXiv preprint arXiv:2608.04450
-        releaseDate: "2026"
+        publisher: AAAI 2027 (accepted)
+        releaseDate: "2027"
         url: https://arxiv.org/abs/2608.04450
 
       - title: "Expert-Choice Routing Enables Adaptive Computation in Diffusion Language Models"
