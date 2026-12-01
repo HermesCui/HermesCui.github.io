@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Full two-page curriculum vitae. Updated September 28, 2026.",
+          description: "Full two-page curriculum vitae. Updated December 1, 2026.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -411,6 +411,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-paper-making-sense-of-dpu-performance-for-cloud-data-processing-has-been-accepted-to-socc-2026",
           title: 'Our paper Making Sense of DPU Performance for Cloud Data Processing has been...',
+          description: "",
+          section: "News",},{id: "news-our-paper-commbench-has-been-accepted-to-aaai-2027",
+          title: 'Our paper CommBench has been accepted to AAAI 2027!',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
