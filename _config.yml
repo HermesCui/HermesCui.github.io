@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Chihan
 last_name: Cui
 contact_note: >
-  
+
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   PhD Student in Computer Science at UW-Madison
 footer_text: >
@@ -246,7 +246,7 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  remove_javascript: false # keep inline scripts (e.g., ClustrMaps)
+  remove_javascript: false # keep inline scripts
   exclude: ["robots.txt", "assets/js/search/*.js"]
 
 # -----------------------------------------------------------------------------
