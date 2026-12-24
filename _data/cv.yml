@@ -33,16 +33,16 @@ cv:
 
     Experience:
       - company: LLM Serving on Chiplet GPUs
-        position: First author | Preprint, December 2026
+        position: Preprint, December 2026
         highlights:
           - "Traced slowdowns during concurrent computation and communication on AMD MI300X GPUs to cross-die synchronization, shared I/O contention, asymmetric links, and limited isolation between dies."
           - "Built a vLLM prototype that separates prefill from decode and uses GPU topology to place workloads and route KV cache transfers."
           - "For Qwen3-30B with 16K-token prompts, the prototype delivered 5.08x the throughput of colocated serving and cut p95 time per output token from 121.5 ms to 7.45 ms."
 
       - company: Expert-Choice Routing for Diffusion Language Models
-        position: Co-first author | COLM 2026
+        position: ""
         highlights:
-          - "Co-first-authored research on expert-choice routing for diffusion language models, enabling balanced expert utilization and adaptive computation."
+          - "Studied how expert-choice routing balances work across experts and adapts computation in diffusion language models."
           - "The approach varies expert capacity across denoising steps, improving throughput and convergence over token-choice routing."
 
       - company: UCCL-EP
@@ -57,7 +57,6 @@ cv:
         position: Benchmarking framework for SmartNICs and DPUs
         start_date: 2024-03
         end_date: 2024-09
-        summary: "Supervisor: Qizhen Zhang & Philip A. Bernstein"
         highlights:
           - "Designed and implemented a flexible benchmarking framework for evaluating DPU performance in disaggregated environments."
 
